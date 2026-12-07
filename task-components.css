@@ -1,0 +1,181 @@
+
+/* Task board layout */
+.task-board {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: #F7F5EC;
+}
+
+/* Individual columns */
+.task-column {
+    flex: 1;
+    min-width: 0;
+    min-height: 450px;
+    padding: 15px;
+    border-right: 1px dashed #999999;
+}
+
+/* Remove border from last column */
+.task-column:last-child {
+    border-right: none;
+}
+
+/* Column headings */
+.task-column h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #222222;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Individual task cards */
+.task-card {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    box-shadow: 2px 3px 4px #00000025;
+    font-family: Arial, sans-serif;
+    color: #222222;
+    overflow-wrap: break-word;
+}
+
+/* Sticky note colours */
+.todo .task-card {
+    background-color: #F2B6CA;
+}
+
+.in-progress .task-card {
+    background-color: #F7E18D;
+}
+
+.done .task-card {
+    background-color: #ABD8BB;
+}
+
+/* Task titles */
+.task-card h3 {
+    font-size: 17px;
+    margin-top: 0;
+    margin-bottom: 6px;
+}
+
+/* Task descriptions */
+.task-card p {
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.task-card p:empty {
+    display: none;
+}
+
+/* Move to label */
+.task-card label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Status dropdown */
+.task-card select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+/* Edit and delete buttons */
+.task-card button {
+    padding: 8px 12px;
+    margin-right: 8px;
+    margin-bottom: 4px;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* Delete button */
+.task-card .delete-button {
+    color: #A33B45;
+}
+
+/* Button hover effect */
+.task-card button:hover {
+    background-color: #E8E8E8;
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+    .task-board {
+        flex-direction: column;
+    }
+
+    .task-column {
+        min-height: auto;
+        border-right: none;
+        border-bottom: 1px dashed #999999;
+    }
+}
+
+
+/* Column heading and count layout */
+.column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.column-header h2 {
+    margin: 0;
+}
+
+/* Circular task count */
+.column-count {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #222222;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+/* Pink heading and count */
+.todo h2 {
+    border-bottom: 5px solid #F2B6CA;
+}
+
+.todo .column-count {
+    background-color: #F2B6CA;
+}
+
+/* Yellow heading and count */
+.in-progress h2 {
+    border-bottom: 5px solid #F7E18D;
+}
+
+.in-progress .column-count {
+    background-color: #F7E18D;
+}
+
+/* Green heading and count */
+.done h2 {
+    border-bottom: 5px solid #ABD8BB;
+}
+
+.done .column-count {
+    background-color: #ABD8BB;
+}
