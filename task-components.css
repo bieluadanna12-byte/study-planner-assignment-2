@@ -179,3 +179,53 @@
 .done .column-count {
     background-color: #ABD8BB;
 }
+
+
+/* Responsive task board */
+.task-card {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+/* Tablets and phones */
+@media screen and (max-width: 768px) {
+    .task-board {
+        flex-direction: column;
+        padding: 12px;
+        gap: 15px;
+    }
+
+    .task-column {
+        width: 100%;
+        min-height: auto;
+        padding: 10px;
+        border-right: none;
+    }
+}
+
+/* Smaller phones */
+@media screen and (max-width: 480px) {
+    .task-board {
+        padding: 8px;
+    }
+
+    .task-column {
+        padding: 8px;
+    }
+
+    .column-header h2 {
+        font-size: 22px;
+    }
+
+    .task-card {
+        padding: 12px;
+    }
+
+    .task-card select {
+        font-size: 16px;
+    }
+
+    .task-card button {
+        padding: 10px;
+    }
+}

@@ -26,6 +26,7 @@ function App() {
         event.preventDefault();
 
         if (title.trim() === "") {
+            alert("Please enter a task title.");
             return;
         }
 
